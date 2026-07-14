@@ -1,0 +1,6 @@
+[submodule "rnnoise"]
+	path = rnnoise
+	url = https://gitlab.xiph.org/xiph/rnnoise.git
+[submodule "DeepFilterNet"]
+	path = DeepFilterNet
+	url = https://github.com/Rikorose/DeepFilterNet
